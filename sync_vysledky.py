@@ -95,6 +95,16 @@ COMPETITIONS = [
                 szfb_part=4898, admin_cid=46, games=False),
     Competition("Liga mladsich ziakov - Biela divizia 2. kolo", 1279, "liga-mladsich-ziakov-bratislava", 22,
                 szfb_part=4899, admin_cid=48, games=False),
+    # 3. kolo (28.11. a 12.12.2026): Heroes v zelenej, Surfers v bielej; chybajuce timy
+    # v zltej, cervenej a bielej su doplnene z pomocnych skrytych zapasov
+    Competition("Liga mladsich ziakov - Zelena divizia 3. kolo", 1279, "liga-mladsich-ziakov-bratislava", 22,
+                szfb_part=4915, admin_cid=51, games=False),
+    Competition("Liga mladsich ziakov - Zlta divizia 3. kolo", 1279, "liga-mladsich-ziakov-bratislava", 22,
+                szfb_part=4916, admin_cid=52, games=False),
+    Competition("Liga mladsich ziakov - Cervena divizia 3. kolo", 1279, "liga-mladsich-ziakov-bratislava", 22,
+                szfb_part=4917, admin_cid=53, games=False),
+    Competition("Liga mladsich ziakov - Biela divizia 3. kolo", 1279, "liga-mladsich-ziakov-bratislava", 22,
+                szfb_part=4918, admin_cid=54, games=False),
     # pripravka: bez tabulky (tim Tsunami ZB Modri); skore zo szfb.sk (0:0) sa zapisuje,
     # aby boli odohrane zapasy v stave "odehrano" - rozhodnutie pouzivatela 2026-10-13
     Competition("Liga starsej pripravky", 1289, "liga-starsej-pripravky-bratislava", 20,
