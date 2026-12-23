@@ -73,6 +73,9 @@ COMPETITIONS = [
     # tabulka zakladnej casti prepisat udajmi z nadstavby
     Competition("Liga dorastencov", 1266, "liga-dorastencov-bratislava", 23,
                 szfb_part=4829, admin_cid=38),
+    # nadstavba timu A (od 23.01.2027); tabulka sa prida az po odohrani prvych zapasov
+    Competition("1. liga dorastencov - Zapad", 1249, "1-liga-dorastencov-divizia-zapad", 23,
+                standings=False),
     # dve divizie, dve sutaze v admine; timy A (zelena) a B (cervena) pod druzstvom Starsi ziaci
     Competition("Liga starsich ziakov - Zelena divizia", 1280, "liga-starsich-ziakov-bratislava", 21,
                 szfb_part=4861, admin_cid=39),
