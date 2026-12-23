@@ -69,7 +69,10 @@ COMPETITIONS = [
     Competition("Extraliga muzov", 1241, "florbalova-extraliga-muzov", 25),
     Competition("Liga juniorov", 1263, "liga-juniorov-bratislava", 24),
     # Tsunami ma v lige dva timy (A a B), oba su v admine pod druzstvom Dorastenci
-    Competition("Liga dorastencov", 1266, "liga-dorastencov-bratislava", 23),
+    # szfb_part = zakladna cast; bez neho by sa po zacati nadstavby (part 4958) mohla
+    # tabulka zakladnej casti prepisat udajmi z nadstavby
+    Competition("Liga dorastencov", 1266, "liga-dorastencov-bratislava", 23,
+                szfb_part=4829, admin_cid=38),
     # dve divizie, dve sutaze v admine; timy A (zelena) a B (cervena) pod druzstvom Starsi ziaci
     Competition("Liga starsich ziakov - Zelena divizia", 1280, "liga-starsich-ziakov-bratislava", 21,
                 szfb_part=4861, admin_cid=39),
